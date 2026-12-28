@@ -1,0 +1,16 @@
+name: inspect
+
+on: push
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+      - name: Show kernel details and files
+        run: |
+          uname -a
+          ls -la
+      - name: Count repository files
+        run: git ls-files | wc -l
