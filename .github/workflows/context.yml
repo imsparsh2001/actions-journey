@@ -4,7 +4,7 @@ jobs:
   describe:
     runs-on: ubuntu-latest
     steps:
-      - name: Print context values
+      - name: Describe this run
         run: |
           echo "Repository: ${{ github.repository }}"
           echo "Branch: ${{ github.ref_name }}"
